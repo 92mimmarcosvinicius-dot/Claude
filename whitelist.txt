@@ -1,0 +1,5 @@
+# Coloque aqui (um por linha, com ou sem @) os perfis que voce quer manter
+# seguindo mesmo que nao te sigam de volta. Linhas com # sao ignoradas.
+# Exemplos:
+# @nasa
+# cristiano

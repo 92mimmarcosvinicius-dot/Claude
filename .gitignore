@@ -1,0 +1,7 @@
+.env
+session.json
+nao_seguem_de_volta.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
